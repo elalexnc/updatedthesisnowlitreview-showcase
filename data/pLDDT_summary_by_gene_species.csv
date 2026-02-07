@@ -1,0 +1,54 @@
+"Species","Gene","Mean_pLDDT"
+"dzilamensis","ATP synthase protein 8",72.7141538461538
+"galapagensis","ATP synthase protein 8",73.2870995670996
+"garciai","ATP synthase protein 8",73.4305321507761
+"iliffei","ATP synthase protein 8",72.3518141592921
+"miravetensis","ATP synthase protein 8",71.5647379912664
+"pearsei","ATP synthase protein 8",72.5521353065539
+"dzilamensis","ATP synthase subunit a",82.3296833621186
+"galapagensis","ATP synthase subunit a",83.1049199084668
+"garciai","ATP synthase subunit a",82.2141618828932
+"iliffei","ATP synthase subunit a",81.9275531303848
+"miravetensis","ATP synthase subunit a",81.8489879240943
+"pearsei","ATP synthase subunit a",83.1512685714285
+"dzilamensis","Complex III subunit 3",96.9153532934132
+"galapagensis","Complex III subunit 3",97.5062314814815
+"garciai","Complex III subunit 3",97.8206313328137
+"iliffei","Complex III subunit 3",97.5616537867079
+"miravetensis","Complex III subunit 3",97.4542803738318
+"pearsei","Complex III subunit 3",97.5025621118012
+"dzilamensis","COX1",95.9820357322597
+"galapagensis","COX1",96.0467749244713
+"garciai","COX1",95.8502751830346
+"iliffei","COX1",95.8070912738215
+"miravetensis","COX1",95.7250175967823
+"pearsei","COX1",96.0086581067473
+"dzilamensis","Cytochrome b",97.3677865873803
+"galapagensis","Cytochrome b",97.521273383656
+"garciai","Cytochrome b",97.4302211951139
+"iliffei","Cytochrome b",97.4075637206223
+"miravetensis","Cytochrome b",97.3998711595639
+"pearsei","Cytochrome b",97.3631089108911
+"dzilamensis","Cytochrome c oxidase polypeptide",79.6108626198083
+"galapagensis","Cytochrome c oxidase polypeptide",75.0086119873817
+"garciai","Cytochrome c oxidase polypeptide",76.548927444795
+"iliffei","Cytochrome c oxidase polypeptide",81.7440694006309
+"miravetensis","Cytochrome c oxidase polypeptide",75.538144654088
+"dzilamensis","NADH dehydrogenase subunit 6",78.9802656826569
+"galapagensis","NADH dehydrogenase subunit 6",78.9211498516321
+"garciai","NADH dehydrogenase subunit 6",80.1815018867925
+"iliffei","NADH dehydrogenase subunit 6",78.258753776435
+"miravetensis","NADH dehydrogenase subunit 6",77.6652462686567
+"pearsei","NADH dehydrogenase subunit 6",78.1686397058823
+"dzilamensis","NADH-ubiquinone oxidoreductase chain 1",87.7567956903432
+"galapagensis","NADH-ubiquinone oxidoreductase chain 1",88.443582866293
+"garciai","NADH-ubiquinone oxidoreductase chain 1",87.9359309791332
+"iliffei","NADH-ubiquinone oxidoreductase chain 1",88.1864262948207
+"miravetensis","NADH-ubiquinone oxidoreductase chain 1",87.721898481215
+"pearsei","NADH-ubiquinone oxidoreductase chain 1",88.3910178926441
+"dzilamensis","NADH-ubiquinone oxidoreductase chain 4L",84.4833902759527
+"galapagensis","NADH-ubiquinone oxidoreductase chain 4L",79.9093939393939
+"garciai","NADH-ubiquinone oxidoreductase chain 4L",85.3657866666667
+"iliffei","NADH-ubiquinone oxidoreductase chain 4L",83.8333465608466
+"miravetensis","NADH-ubiquinone oxidoreductase chain 4L",85.1675757575758
+"pearsei","NADH-ubiquinone oxidoreductase chain 4L",84.4004036458333

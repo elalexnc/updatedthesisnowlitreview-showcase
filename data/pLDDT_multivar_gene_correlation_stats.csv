@@ -1,0 +1,37 @@
+"Gene_1","Gene_2","Spearman_rho","P_value","N_complete","FDR_BH"
+"ATP synthase protein 8","ATP synthase subunit a",0.485714285714286,0.328723032069971,6,0.924234958132452
+"ATP synthase protein 8","Complex III subunit 3",0.428571428571429,0.396501457725947,6,0.924234958132452
+"ATP synthase protein 8","COX1",0.6,0.208,6,0.924234958132452
+"ATP synthase protein 8","Cytochrome b",0.485714285714286,0.328723032069971,6,0.924234958132452
+"ATP synthase protein 8","Cytochrome c oxidase polypeptide",-0.2,0.747060078104662,5,0.924234958132452
+"ATP synthase protein 8","NADH dehydrogenase subunit 6",0.885714285714286,0.0188454810495627,6,0.339218658892128
+"ATP synthase protein 8","NADH-ubiquinone oxidoreductase chain 1",0.371428571428571,0.468478134110787,6,0.924234958132452
+"ATP synthase protein 8","NADH-ubiquinone oxidoreductase chain 4L",0.0857142857142857,0.871743440233236,6,0.924234958132452
+"ATP synthase subunit a","Complex III subunit 3",-0.0857142857142857,0.871743440233237,6,0.924234958132452
+"ATP synthase subunit a","COX1",0.942857142857143,0.00480466472303207,6,0.172967930029154
+"ATP synthase subunit a","Cytochrome b",-0.2,0.704,6,0.924234958132452
+"ATP synthase subunit a","Cytochrome c oxidase polypeptide",-0.3,0.623837664781073,5,0.924234958132452
+"ATP synthase subunit a","NADH dehydrogenase subunit 6",0.2,0.704,6,0.924234958132452
+"ATP synthase subunit a","NADH-ubiquinone oxidoreductase chain 1",0.714285714285714,0.110787172011662,6,0.797667638483964
+"ATP synthase subunit a","NADH-ubiquinone oxidoreductase chain 4L",-0.428571428571429,0.396501457725947,6,0.924234958132452
+"Complex III subunit 3","COX1",-0.0285714285714286,0.957154518950437,6,0.957154518950437
+"Complex III subunit 3","Cytochrome b",0.657142857142857,0.156174927113702,6,0.924234958132452
+"Complex III subunit 3","Cytochrome c oxidase polypeptide",0.1,0.872888571569538,5,0.924234958132452
+"Complex III subunit 3","NADH dehydrogenase subunit 6",0.371428571428571,0.468478134110787,6,0.924234958132452
+"Complex III subunit 3","NADH-ubiquinone oxidoreductase chain 1",0.428571428571429,0.396501457725947,6,0.924234958132452
+"Complex III subunit 3","NADH-ubiquinone oxidoreductase chain 4L",-0.0285714285714286,0.957154518950437,6,0.957154518950437
+"COX1","Cytochrome b",0.0857142857142857,0.871743440233236,6,0.924234958132452
+"COX1","Cytochrome c oxidase polypeptide",-0.3,0.623837664781073,5,0.924234958132452
+"COX1","NADH dehydrogenase subunit 6",0.314285714285714,0.544093294460641,6,0.924234958132452
+"COX1","NADH-ubiquinone oxidoreductase chain 1",0.771428571428571,0.0723965014577259,6,0.651568513119533
+"COX1","NADH-ubiquinone oxidoreductase chain 4L",-0.542857142857143,0.265702623906705,6,0.924234958132452
+"Cytochrome b","Cytochrome c oxidase polypeptide",-0.5,0.39100221895577,5,0.924234958132452
+"Cytochrome b","NADH dehydrogenase subunit 6",0.428571428571429,0.396501457725947,6,0.924234958132452
+"Cytochrome b","NADH-ubiquinone oxidoreductase chain 1",0.314285714285714,0.544093294460641,6,0.924234958132452
+"Cytochrome b","NADH-ubiquinone oxidoreductase chain 4L",-0.2,0.704,6,0.924234958132452
+"Cytochrome c oxidase polypeptide","NADH dehydrogenase subunit 6",0.1,0.872888571569538,5,0.924234958132452
+"Cytochrome c oxidase polypeptide","NADH-ubiquinone oxidoreductase chain 1",-0.1,0.872888571569538,5,0.924234958132452
+"Cytochrome c oxidase polypeptide","NADH-ubiquinone oxidoreductase chain 4L",0.1,0.872888571569538,5,0.924234958132452
+"NADH dehydrogenase subunit 6","NADH-ubiquinone oxidoreductase chain 1",0.0857142857142857,0.871743440233236,6,0.924234958132452
+"NADH dehydrogenase subunit 6","NADH-ubiquinone oxidoreductase chain 4L",0.2,0.704,6,0.924234958132452
+"NADH-ubiquinone oxidoreductase chain 1","NADH-ubiquinone oxidoreductase chain 4L",-0.771428571428571,0.0723965014577259,6,0.651568513119533
