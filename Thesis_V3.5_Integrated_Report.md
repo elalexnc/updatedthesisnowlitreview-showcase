@@ -1,6 +1,6 @@
 # Thesis v3.5 Integrated Report
 
-This report integrates all exported pLDDT and multivariate figures with formal interpretation and APA-style citation support.
+This report integrates all exported pLDDT and multivariate figures with formal interpretation and refrence support.
 
 ## Purpose and Positioning
 - This version is a thesis-turned literature review update built to be reusable for future scientific extension.
@@ -202,7 +202,7 @@ Scree interpretation: PC1 explains 45.44 % and PC2 explains 19.80 %, for 65.25 %
 ## Integrated Conclusion
 Across figures, the analysis suggests structured species-level OXPHOS confidence differences from convergent descriptive and inferential evidence. The strongest observed shifts in this dataset are concentrated in Cytochrome c oxidase polypeptide, NADH-ubiquinone oxidoreductase chain 4L, NADH dehydrogenase subunit 6 while comparatively weaker/conserved behavior appears in COX1; Cytochrome b . Genes with unavailable inferential status under current replicate constraints: none . Coherence is demonstrated by compatible organization across heatmap, correlation, and PCA diagnostics rather than isolated figure-specific effects. For dzilamensis, mixed-profile interpretation is defined specifically by higher-rank genes Cytochrome c oxidase polypeptide; NADH dehydrogenase subunit 6 , mid-rank genes ATP synthase protein 8; ATP synthase subunit a; COX1; NADH-ubiquinone oxidoreductase chain 4L , and lower-rank genes Complex III subunit 3; Cytochrome b; NADH-ubiquinone oxidoreductase chain 1 . The working review hypothesis is pathway- and gene-specific adaptation-linked differentiation rather than global up/down shifts across OXPHOS. These statements are supported by the formal evidence stack (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995; Spearman, 1904; Jolliffe & Cadima, 2016; Chavez-Solis et al., 2022; Chavez-Solis et al., 2020; Jurado-Rivera et al., 2017) .
 
-## References (APA 7th)
+## References
 
 - Abramson, J., Adler, J., Dunger, J., Evans, R., Green, T., Pritzel, A., Ronneberger, O., Willmore, L., Ballard, A. J., Bambrick, J., Bodenstein, S., et al. (2024). Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature, 630(8016), 493-500. https://doi.org/10.1038/s41586-024-07487-w
 - Jumper, J., Evans, R., Pritzel, A., Green, T., Figurnov, M., Ronneberger, O., Tunyasuvunakool, K., Bates, R., Zidek, A., Potapenko, A., Bridgland, A., et al. (2021). Highly accurate protein structure prediction with AlphaFold. Nature, 596(7873), 583-589. https://doi.org/10.1038/s41586-021-03819-2
@@ -214,12 +214,4 @@ Across figures, the analysis suggests structured species-level OXPHOS confidence
 - Chavez-Solis, E. M., Rodriguez-Canul, R., Simoes, N., Bal, S., Cristy, D. F., Bracken-Grissom, H. D., & Simith, D. J. (2022). Linking physiology and ecology in anchialine shrimps of the genus Typhlatya. Frontiers in Marine Science, 9, 892274. https://doi.org/10.3389/fmars.2022.892274
 - Chavez-Solis, E. M., Solis, C., Simoes, N., Hernandez-Arana, H., Bracken-Grissom, H. D., & Iliffe, T. M. (2020). Distribution and niche partitioning in anchialine cave shrimps (Typhlatya). Scientific Reports, 10, 13252. https://doi.org/10.1038/s41598-020-69562-2
 - Jurado-Rivera, J. A., Pons, J., Alvarez, F., Botello, A., Humphreys, W. F., Page, T. J., Iliffe, T. M., Willassen, E., Meland, K., Juan, C., & Jaume, D. (2017). Phylogeography and systematics of anchialine cave shrimps in Typhlatya. Scientific Reports, 7, 4928. https://doi.org/10.1038/s41598-017-03107-y
-- National Center for Biotechnology Information. (n.d.). MT-ATP8 gene (Gene ID: 4509). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene/4509
-- National Center for Biotechnology Information. (n.d.). MT-ATP6 gene (Gene ID: 4508). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene/4508
-- National Center for Biotechnology Information. (n.d.). UQCRQ gene (Gene ID: 27089). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene/27089
-- National Center for Biotechnology Information. (n.d.). MT-CO1 gene (Gene ID: 4512). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene/4512
-- National Center for Biotechnology Information. (n.d.). MT-CYB gene (Gene ID: 4519). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene/4519
-- National Center for Biotechnology Information. (n.d.). MT-CO3 gene (Gene ID: 4514). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene/4514
-- National Center for Biotechnology Information. (n.d.). MT-ND6 gene (Gene ID: 4541). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene/4541
-- National Center for Biotechnology Information. (n.d.). MT-ND1 gene (Gene ID: 4535). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene/4535
-- National Center for Biotechnology Information. (n.d.). MT-ND4L gene (Gene ID: 4539). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene/4539
+- National Center for Biotechnology Information. (n.d.). NCBI Gene. Retrieved February 7, 2026, from https://www.ncbi.nlm.nih.gov/gene
