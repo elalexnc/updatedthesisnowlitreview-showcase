@@ -7,6 +7,11 @@ This report integrates all exported pLDDT and multivariate figures with formal i
 - It is intentionally written as a portfolio-level demonstration of advanced multivariate reasoning in biological data analysis.
 - Every major interpretive claim is paired with source attribution.
 
+## Human Review Checklist
+- Verify quantitative values, species labels, and gene mappings against exported tables and plots.
+- Confirm interpretation boundaries keep Results data-grounded and mechanistic claims out of scope.
+- Complete final author sign-off before submission or public release.
+
 ## Methodological Foundation
 - pLDDT is interpreted as model confidence rather than direct molecular dynamics (Jumper et al., 2021; Abramson et al., 2024; Mariani et al., 2013).
 - Species-level statistical contrasts use rank-based nonparametrics with multiplicity control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995).
@@ -65,142 +70,142 @@ This report integrates all exported pLDDT and multivariate figures with formal i
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_hist_ATP_synthase_protein_8.png)
 
-Histogram interpretation: This panel shows residue-level confidence distribution shape by species for this gene (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 71.56 to 73.43 (range 1.87). Highest mean: garciai (73.43); lowest mean: miravetensis (71.56). Kruskal-Wallis p=0.0319, BH-FDR=0.0410. Gene context: ATP synthase protein 8 is treated here as a Complex V (ATP synthase) annotation. ATP synthase-associated mitochondrial subunit annotation used to track species-level confidence behavior in oxidative phosphorylation models. (NCBI Gene (MT-ATP8)) These distribution-level comparisons are evaluated with rank-based inference and FDR control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995) .
+Histogram interpretation: Species-level residue pLDDT distributions are shown (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 71.56 to 73.43 (range 1.87). Highest mean: garciai (73.43); lowest mean: miravetensis (71.56). Kruskal-Wallis p=0.0319, BH-FDR=0.0410. Gene context: ATP synthase protein 8 is analyzed as a Complex V (ATP synthase) annotation. ATP synthase-associated mitochondrial subunit annotation used to track species-level confidence behavior in oxidative phosphorylation models. (NCBI Gene (MT-ATP8)) 
 
 ### plddt_box_ATP_synthase_protein_8.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_box_ATP_synthase_protein_8.png)
 
-Boxplot interpretation: This panel summarizes species-level central tendency and spread for residue-level pLDDT (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 71.56 to 73.43 (range 1.87). Highest mean: garciai (73.43); lowest mean: miravetensis (71.56). Kruskal-Wallis p=0.0319, BH-FDR=0.0410. Gene context: ATP synthase protein 8 is treated here as a Complex V (ATP synthase) annotation. ATP synthase-associated mitochondrial subunit annotation used to track species-level confidence behavior in oxidative phosphorylation models. (NCBI Gene (MT-ATP8)) Interpret this panel as a comparative ranking tool across species, not as direct proof of molecular mechanism.
+Boxplot interpretation: Species-level pLDDT median and spread are summarized (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 71.56 to 73.43 (range 1.87). Highest mean: garciai (73.43); lowest mean: miravetensis (71.56). Kruskal-Wallis p=0.0319, BH-FDR=0.0410. Gene context: ATP synthase protein 8 is analyzed as a Complex V (ATP synthase) annotation. ATP synthase-associated mitochondrial subunit annotation used to track species-level confidence behavior in oxidative phosphorylation models. (NCBI Gene (MT-ATP8)) Use this panel as comparative ranking evidence, not mechanistic proof.
 
 ### plddt_hist_ATP_synthase_subunit_a.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_hist_ATP_synthase_subunit_a.png)
 
-Histogram interpretation: This panel shows residue-level confidence distribution shape by species for this gene (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 81.85 to 83.15 (range 1.30). Highest mean: pearsei (83.15); lowest mean: miravetensis (81.85). Kruskal-Wallis p=5.14e-13, BH-FDR=9.26e-13. Gene context: ATP synthase subunit a is treated here as a Complex V (ATP synthase) annotation. ATP synthase proton-translocation machinery annotation used as a cross-species confidence comparator. (NCBI Gene (MT-ATP6)) These distribution-level comparisons are evaluated with rank-based inference and FDR control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995) .
+Histogram interpretation: Species-level residue pLDDT distributions are shown (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 81.85 to 83.15 (range 1.30). Highest mean: pearsei (83.15); lowest mean: miravetensis (81.85). Kruskal-Wallis p=5.14e-13, BH-FDR=9.26e-13. Gene context: ATP synthase subunit a is analyzed as a Complex V (ATP synthase) annotation. ATP synthase proton-translocation machinery annotation used as a cross-species confidence comparator. (NCBI Gene (MT-ATP6)) 
 
 ### plddt_box_ATP_synthase_subunit_a.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_box_ATP_synthase_subunit_a.png)
 
-Boxplot interpretation: This panel summarizes species-level central tendency and spread for residue-level pLDDT (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 81.85 to 83.15 (range 1.30). Highest mean: pearsei (83.15); lowest mean: miravetensis (81.85). Kruskal-Wallis p=5.14e-13, BH-FDR=9.26e-13. Gene context: ATP synthase subunit a is treated here as a Complex V (ATP synthase) annotation. ATP synthase proton-translocation machinery annotation used as a cross-species confidence comparator. (NCBI Gene (MT-ATP6)) Interpret this panel as a comparative ranking tool across species, not as direct proof of molecular mechanism.
+Boxplot interpretation: Species-level pLDDT median and spread are summarized (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 81.85 to 83.15 (range 1.30). Highest mean: pearsei (83.15); lowest mean: miravetensis (81.85). Kruskal-Wallis p=5.14e-13, BH-FDR=9.26e-13. Gene context: ATP synthase subunit a is analyzed as a Complex V (ATP synthase) annotation. ATP synthase proton-translocation machinery annotation used as a cross-species confidence comparator. (NCBI Gene (MT-ATP6)) Use this panel as comparative ranking evidence, not mechanistic proof.
 
 ### plddt_hist_Complex_III_subunit_3.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_hist_Complex_III_subunit_3.png)
 
-Histogram interpretation: This panel shows residue-level confidence distribution shape by species for this gene (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 96.92 to 97.82 (range 0.91). Highest mean: garciai (97.82); lowest mean: dzilamensis (96.92). Kruskal-Wallis p=5.89e-32, BH-FDR=5.30e-31. Gene context: Complex III subunit 3 is treated here as a Complex III (cytochrome bc1-associated annotation) annotation. Complex III-associated annotation used to evaluate species-level variation in electron-transfer system confidence. (NCBI Gene (UQCRQ)) These distribution-level comparisons are evaluated with rank-based inference and FDR control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995) .
+Histogram interpretation: Species-level residue pLDDT distributions are shown (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 96.92 to 97.82 (range 0.91). Highest mean: garciai (97.82); lowest mean: dzilamensis (96.92). Kruskal-Wallis p=5.89e-32, BH-FDR=5.30e-31. Gene context: Complex III subunit 3 is analyzed as a Complex III (cytochrome bc1-associated annotation) annotation. Complex III-associated annotation used to evaluate species-level variation in electron-transfer system confidence. (NCBI Gene (UQCRQ)) 
 
 ### plddt_box_Complex_III_subunit_3.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_box_Complex_III_subunit_3.png)
 
-Boxplot interpretation: This panel summarizes species-level central tendency and spread for residue-level pLDDT (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 96.92 to 97.82 (range 0.91). Highest mean: garciai (97.82); lowest mean: dzilamensis (96.92). Kruskal-Wallis p=5.89e-32, BH-FDR=5.30e-31. Gene context: Complex III subunit 3 is treated here as a Complex III (cytochrome bc1-associated annotation) annotation. Complex III-associated annotation used to evaluate species-level variation in electron-transfer system confidence. (NCBI Gene (UQCRQ)) Interpret this panel as a comparative ranking tool across species, not as direct proof of molecular mechanism.
+Boxplot interpretation: Species-level pLDDT median and spread are summarized (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 96.92 to 97.82 (range 0.91). Highest mean: garciai (97.82); lowest mean: dzilamensis (96.92). Kruskal-Wallis p=5.89e-32, BH-FDR=5.30e-31. Gene context: Complex III subunit 3 is analyzed as a Complex III (cytochrome bc1-associated annotation) annotation. Complex III-associated annotation used to evaluate species-level variation in electron-transfer system confidence. (NCBI Gene (UQCRQ)) Use this panel as comparative ranking evidence, not mechanistic proof.
 
 ### plddt_hist_COX1.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_hist_COX1.png)
 
-Histogram interpretation: This panel shows residue-level confidence distribution shape by species for this gene (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 95.73 to 96.05 (range 0.32). Highest mean: galapagensis (96.05); lowest mean: miravetensis (95.73). Kruskal-Wallis p=0.1733, BH-FDR=0.1733. Gene context: COX1 is treated here as a Complex IV (cytochrome c oxidase) annotation. Core cytochrome c oxidase subunit annotation commonly used in mitochondrial comparative analyses. (NCBI Gene (MT-CO1)) These distribution-level comparisons are evaluated with rank-based inference and FDR control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995) .
+Histogram interpretation: Species-level residue pLDDT distributions are shown (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 95.73 to 96.05 (range 0.32). Highest mean: galapagensis (96.05); lowest mean: miravetensis (95.73). Kruskal-Wallis p=0.1733, BH-FDR=0.1733. Gene context: COX1 is analyzed as a Complex IV (cytochrome c oxidase) annotation. Core cytochrome c oxidase subunit annotation commonly used in mitochondrial comparative analyses. (NCBI Gene (MT-CO1)) 
 
 ### plddt_box_COX1.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_box_COX1.png)
 
-Boxplot interpretation: This panel summarizes species-level central tendency and spread for residue-level pLDDT (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 95.73 to 96.05 (range 0.32). Highest mean: galapagensis (96.05); lowest mean: miravetensis (95.73). Kruskal-Wallis p=0.1733, BH-FDR=0.1733. Gene context: COX1 is treated here as a Complex IV (cytochrome c oxidase) annotation. Core cytochrome c oxidase subunit annotation commonly used in mitochondrial comparative analyses. (NCBI Gene (MT-CO1)) Interpret this panel as a comparative ranking tool across species, not as direct proof of molecular mechanism.
+Boxplot interpretation: Species-level pLDDT median and spread are summarized (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 95.73 to 96.05 (range 0.32). Highest mean: galapagensis (96.05); lowest mean: miravetensis (95.73). Kruskal-Wallis p=0.1733, BH-FDR=0.1733. Gene context: COX1 is analyzed as a Complex IV (cytochrome c oxidase) annotation. Core cytochrome c oxidase subunit annotation commonly used in mitochondrial comparative analyses. (NCBI Gene (MT-CO1)) Use this panel as comparative ranking evidence, not mechanistic proof.
 
 ### plddt_hist_Cytochrome_b.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_hist_Cytochrome_b.png)
 
-Histogram interpretation: This panel shows residue-level confidence distribution shape by species for this gene (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 97.36 to 97.52 (range 0.16). Highest mean: galapagensis (97.52); lowest mean: pearsei (97.36). Kruskal-Wallis p=0.0689, BH-FDR=0.0775. Gene context: Cytochrome b is treated here as a Complex III (cytochrome bc1) annotation. Cytochrome b-linked Complex III annotation for electron-transfer pathway context. (NCBI Gene (MT-CYB)) These distribution-level comparisons are evaluated with rank-based inference and FDR control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995) .
+Histogram interpretation: Species-level residue pLDDT distributions are shown (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 97.36 to 97.52 (range 0.16). Highest mean: galapagensis (97.52); lowest mean: pearsei (97.36). Kruskal-Wallis p=0.0689, BH-FDR=0.0775. Gene context: Cytochrome b is analyzed as a Complex III (cytochrome bc1) annotation. Cytochrome b-linked Complex III annotation for electron-transfer pathway context. (NCBI Gene (MT-CYB)) 
 
 ### plddt_box_Cytochrome_b.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_box_Cytochrome_b.png)
 
-Boxplot interpretation: This panel summarizes species-level central tendency and spread for residue-level pLDDT (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 97.36 to 97.52 (range 0.16). Highest mean: galapagensis (97.52); lowest mean: pearsei (97.36). Kruskal-Wallis p=0.0689, BH-FDR=0.0775. Gene context: Cytochrome b is treated here as a Complex III (cytochrome bc1) annotation. Cytochrome b-linked Complex III annotation for electron-transfer pathway context. (NCBI Gene (MT-CYB)) Interpret this panel as a comparative ranking tool across species, not as direct proof of molecular mechanism.
+Boxplot interpretation: Species-level pLDDT median and spread are summarized (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 97.36 to 97.52 (range 0.16). Highest mean: galapagensis (97.52); lowest mean: pearsei (97.36). Kruskal-Wallis p=0.0689, BH-FDR=0.0775. Gene context: Cytochrome b is analyzed as a Complex III (cytochrome bc1) annotation. Cytochrome b-linked Complex III annotation for electron-transfer pathway context. (NCBI Gene (MT-CYB)) Use this panel as comparative ranking evidence, not mechanistic proof.
 
 ### plddt_hist_Cytochrome_c_oxidase_polypeptide.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_hist_Cytochrome_c_oxidase_polypeptide.png)
 
-Histogram interpretation: This panel shows residue-level confidence distribution shape by species for this gene (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 75.01 to 81.74 (range 6.74). Highest mean: iliffei (81.74); lowest mean: galapagensis (75.01). Kruskal-Wallis p=3.95e-17, BH-FDR=1.18e-16. Gene context: Cytochrome c oxidase polypeptide is treated here as a Complex IV (cytochrome c oxidase-associated annotation) annotation. Cytochrome c oxidase polypeptide annotation used for Complex IV confidence-pattern comparisons. (NCBI Gene (MT-CO3)) These distribution-level comparisons are evaluated with rank-based inference and FDR control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995) .
+Histogram interpretation: Species-level residue pLDDT distributions are shown (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 75.01 to 81.74 (range 6.74). Highest mean: iliffei (81.74); lowest mean: galapagensis (75.01). Kruskal-Wallis p=3.95e-17, BH-FDR=1.18e-16. Gene context: Cytochrome c oxidase polypeptide is analyzed as a Complex IV (cytochrome c oxidase-associated annotation) annotation. Cytochrome c oxidase polypeptide annotation used for Complex IV confidence-pattern comparisons. (NCBI Gene (MT-CO3)) 
 
 ### plddt_box_Cytochrome_c_oxidase_polypeptide.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_box_Cytochrome_c_oxidase_polypeptide.png)
 
-Boxplot interpretation: This panel summarizes species-level central tendency and spread for residue-level pLDDT (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 75.01 to 81.74 (range 6.74). Highest mean: iliffei (81.74); lowest mean: galapagensis (75.01). Kruskal-Wallis p=3.95e-17, BH-FDR=1.18e-16. Gene context: Cytochrome c oxidase polypeptide is treated here as a Complex IV (cytochrome c oxidase-associated annotation) annotation. Cytochrome c oxidase polypeptide annotation used for Complex IV confidence-pattern comparisons. (NCBI Gene (MT-CO3)) Interpret this panel as a comparative ranking tool across species, not as direct proof of molecular mechanism.
+Boxplot interpretation: Species-level pLDDT median and spread are summarized (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 75.01 to 81.74 (range 6.74). Highest mean: iliffei (81.74); lowest mean: galapagensis (75.01). Kruskal-Wallis p=3.95e-17, BH-FDR=1.18e-16. Gene context: Cytochrome c oxidase polypeptide is analyzed as a Complex IV (cytochrome c oxidase-associated annotation) annotation. Cytochrome c oxidase polypeptide annotation used for Complex IV confidence-pattern comparisons. (NCBI Gene (MT-CO3)) Use this panel as comparative ranking evidence, not mechanistic proof.
 
 ### plddt_hist_NADH_dehydrogenase_subunit_6.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_hist_NADH_dehydrogenase_subunit_6.png)
 
-Histogram interpretation: This panel shows residue-level confidence distribution shape by species for this gene (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 77.67 to 80.18 (range 2.52). Highest mean: garciai (80.18); lowest mean: miravetensis (77.67). Kruskal-Wallis p=4.71e-08, BH-FDR=7.07e-08. Gene context: NADH dehydrogenase subunit 6 is treated here as a Complex I (NADH dehydrogenase) annotation. NADH dehydrogenase membrane-arm annotation for Complex I confidence-pattern analysis. (NCBI Gene (MT-ND6)) These distribution-level comparisons are evaluated with rank-based inference and FDR control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995) .
+Histogram interpretation: Species-level residue pLDDT distributions are shown (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 77.67 to 80.18 (range 2.52). Highest mean: garciai (80.18); lowest mean: miravetensis (77.67). Kruskal-Wallis p=4.71e-08, BH-FDR=7.07e-08. Gene context: NADH dehydrogenase subunit 6 is analyzed as a Complex I (NADH dehydrogenase) annotation. NADH dehydrogenase membrane-arm annotation for Complex I confidence-pattern analysis. (NCBI Gene (MT-ND6)) 
 
 ### plddt_box_NADH_dehydrogenase_subunit_6.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_box_NADH_dehydrogenase_subunit_6.png)
 
-Boxplot interpretation: This panel summarizes species-level central tendency and spread for residue-level pLDDT (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 77.67 to 80.18 (range 2.52). Highest mean: garciai (80.18); lowest mean: miravetensis (77.67). Kruskal-Wallis p=4.71e-08, BH-FDR=7.07e-08. Gene context: NADH dehydrogenase subunit 6 is treated here as a Complex I (NADH dehydrogenase) annotation. NADH dehydrogenase membrane-arm annotation for Complex I confidence-pattern analysis. (NCBI Gene (MT-ND6)) Interpret this panel as a comparative ranking tool across species, not as direct proof of molecular mechanism.
+Boxplot interpretation: Species-level pLDDT median and spread are summarized (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 77.67 to 80.18 (range 2.52). Highest mean: garciai (80.18); lowest mean: miravetensis (77.67). Kruskal-Wallis p=4.71e-08, BH-FDR=7.07e-08. Gene context: NADH dehydrogenase subunit 6 is analyzed as a Complex I (NADH dehydrogenase) annotation. NADH dehydrogenase membrane-arm annotation for Complex I confidence-pattern analysis. (NCBI Gene (MT-ND6)) Use this panel as comparative ranking evidence, not mechanistic proof.
 
 ### plddt_hist_NADH-ubiquinone_oxidoreductase_chain_1.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_hist_NADH-ubiquinone_oxidoreductase_chain_1.png)
 
-Histogram interpretation: This panel shows residue-level confidence distribution shape by species for this gene (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 87.72 to 88.44 (range 0.72). Highest mean: galapagensis (88.44); lowest mean: miravetensis (87.72). Kruskal-Wallis p=6.85e-16, BH-FDR=1.54e-15. Gene context: NADH-ubiquinone oxidoreductase chain 1 is treated here as a Complex I (NADH dehydrogenase) annotation. NADH-ubiquinone oxidoreductase chain annotation for Complex I species-comparison profiling. (NCBI Gene (MT-ND1)) These distribution-level comparisons are evaluated with rank-based inference and FDR control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995) .
+Histogram interpretation: Species-level residue pLDDT distributions are shown (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 87.72 to 88.44 (range 0.72). Highest mean: galapagensis (88.44); lowest mean: miravetensis (87.72). Kruskal-Wallis p=6.85e-16, BH-FDR=1.54e-15. Gene context: NADH-ubiquinone oxidoreductase chain 1 is analyzed as a Complex I (NADH dehydrogenase) annotation. NADH-ubiquinone oxidoreductase chain annotation for Complex I species-comparison profiling. (NCBI Gene (MT-ND1)) 
 
 ### plddt_box_NADH-ubiquinone_oxidoreductase_chain_1.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_box_NADH-ubiquinone_oxidoreductase_chain_1.png)
 
-Boxplot interpretation: This panel summarizes species-level central tendency and spread for residue-level pLDDT (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 87.72 to 88.44 (range 0.72). Highest mean: galapagensis (88.44); lowest mean: miravetensis (87.72). Kruskal-Wallis p=6.85e-16, BH-FDR=1.54e-15. Gene context: NADH-ubiquinone oxidoreductase chain 1 is treated here as a Complex I (NADH dehydrogenase) annotation. NADH-ubiquinone oxidoreductase chain annotation for Complex I species-comparison profiling. (NCBI Gene (MT-ND1)) Interpret this panel as a comparative ranking tool across species, not as direct proof of molecular mechanism.
+Boxplot interpretation: Species-level pLDDT median and spread are summarized (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 87.72 to 88.44 (range 0.72). Highest mean: galapagensis (88.44); lowest mean: miravetensis (87.72). Kruskal-Wallis p=6.85e-16, BH-FDR=1.54e-15. Gene context: NADH-ubiquinone oxidoreductase chain 1 is analyzed as a Complex I (NADH dehydrogenase) annotation. NADH-ubiquinone oxidoreductase chain annotation for Complex I species-comparison profiling. (NCBI Gene (MT-ND1)) Use this panel as comparative ranking evidence, not mechanistic proof.
 
 ### plddt_hist_NADH-ubiquinone_oxidoreductase_chain_4L.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_hist_NADH-ubiquinone_oxidoreductase_chain_4L.png)
 
-Histogram interpretation: This panel shows residue-level confidence distribution shape by species for this gene (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 79.91 to 85.37 (range 5.46). Highest mean: garciai (85.37); lowest mean: galapagensis (79.91). Kruskal-Wallis p=3.26e-31, BH-FDR=1.47e-30. Gene context: NADH-ubiquinone oxidoreductase chain 4L is treated here as a Complex I (NADH dehydrogenase) annotation. NADH-ubiquinone oxidoreductase chain annotation for Complex I species-comparison profiling. (NCBI Gene (MT-ND4L)) These distribution-level comparisons are evaluated with rank-based inference and FDR control (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995) .
+Histogram interpretation: Species-level residue pLDDT distributions are shown (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 79.91 to 85.37 (range 5.46). Highest mean: garciai (85.37); lowest mean: galapagensis (79.91). Kruskal-Wallis p=3.26e-31, BH-FDR=1.47e-30. Gene context: NADH-ubiquinone oxidoreductase chain 4L is analyzed as a Complex I (NADH dehydrogenase) annotation. NADH-ubiquinone oxidoreductase chain annotation for Complex I species-comparison profiling. (NCBI Gene (MT-ND4L)) 
 
 ### plddt_box_NADH-ubiquinone_oxidoreductase_chain_4L.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/plddt_box_NADH-ubiquinone_oxidoreductase_chain_4L.png)
 
-Boxplot interpretation: This panel summarizes species-level central tendency and spread for residue-level pLDDT (Jumper et al., 2021; Mariani et al., 2013) . Mean pLDDT range across species is 79.91 to 85.37 (range 5.46). Highest mean: garciai (85.37); lowest mean: galapagensis (79.91). Kruskal-Wallis p=3.26e-31, BH-FDR=1.47e-30. Gene context: NADH-ubiquinone oxidoreductase chain 4L is treated here as a Complex I (NADH dehydrogenase) annotation. NADH-ubiquinone oxidoreductase chain annotation for Complex I species-comparison profiling. (NCBI Gene (MT-ND4L)) Interpret this panel as a comparative ranking tool across species, not as direct proof of molecular mechanism.
+Boxplot interpretation: Species-level pLDDT median and spread are summarized (Jumper et al., 2021; Mariani et al., 2013). Mean pLDDT range across species is 79.91 to 85.37 (range 5.46). Highest mean: garciai (85.37); lowest mean: galapagensis (79.91). Kruskal-Wallis p=3.26e-31, BH-FDR=1.47e-30. Gene context: NADH-ubiquinone oxidoreductase chain 4L is analyzed as a Complex I (NADH dehydrogenase) annotation. NADH-ubiquinone oxidoreductase chain annotation for Complex I species-comparison profiling. (NCBI Gene (MT-ND4L)) Use this panel as comparative ranking evidence, not mechanistic proof.
 
 ### pLDDT_PCA_biplot.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/pLDDT_PCA_biplot.png)
 
-Legacy PCA interpretation: Species points and gene loading arrows summarize major covariance directions under dimensionality reduction (Jolliffe & Cadima, 2016) . Dropped gene(s) in legacy PCA due to missingness: Cytochrome c oxidase polypeptide . This panel is retained as historical context; the v3.5 multivariate section is the primary synthesis view.
+Legacy PCA interpretation: Species points and gene loading arrows summarize major covariance directions under dimensionality reduction (Jolliffe & Cadima, 2016). Dropped gene(s) in legacy PCA due to missingness: Cytochrome c oxidase polypeptide. This panel is retained as historical context; the v3.5 multivariate section is the primary synthesis view.
 
 ### pLDDT_multivar_species_gene_zscore_heatmap.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/pLDDT_multivar_species_gene_zscore_heatmap.png)
 
-Multivariate heatmap interpretation: Rows (species) and columns (genes) are jointly clustered after gene-wise standardization to expose cross-gene structure. This enables matrix-level comparison that is not visible in isolated single-gene plots (Jolliffe & Cadima, 2016; Spearman, 1904) . The ecological framing for species-level differences follows prior Typhlatya physiology and habitat-partitioning evidence (Chavez-Solis et al., 2022; Chavez-Solis et al., 2020; Jurado-Rivera et al., 2017) .
+Multivariate heatmap interpretation: Rows (species) and columns (genes) are jointly clustered after gene-wise standardization to expose cross-gene structure. This enables matrix-level comparison that is not visible in isolated single-gene plots (Jolliffe & Cadima, 2016; Spearman, 1904). The ecological framing for species-level differences follows prior Typhlatya physiology and habitat-partitioning evidence (Chavez-Solis et al., 2022; Chavez-Solis et al., 2020; Jurado-Rivera et al., 2017).
 
 ### pLDDT_multivar_gene_correlation_heatmap.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/pLDDT_multivar_gene_correlation_heatmap.png)
 
-Correlation heatmap interpretation: This matrix quantifies monotonic co-variation among genes across species using Spearman correlation (Spearman, 1904) . FDR correction is applied to limit false positives under multiple comparisons (Benjamini & Hochberg, 1995) . Current FDR-significant pairs: 0 . Top absolute rho pairs: ATP synthase subunit a vs COX1 (rho=0.943, FDR=0.1730); ATP synthase protein 8 vs NADH dehydrogenase subunit 6 (rho=0.886, FDR=0.3392); COX1 vs NADH-ubiquinone oxidoreductase chain 1 (rho=0.771, FDR=0.6516) . Interpret this map as an effect-size prioritization framework rather than a confirmatory endpoint.
+Correlation heatmap interpretation: This matrix quantifies monotonic co-variation among genes across species using Spearman correlation (Spearman, 1904). FDR correction is applied to limit false positives under multiple comparisons (Benjamini & Hochberg, 1995). Current FDR-significant pairs: 0. Top absolute rho pairs: ATP synthase subunit a vs COX1 (rho=0.943, FDR=0.1730); ATP synthase protein 8 vs NADH dehydrogenase subunit 6 (rho=0.886, FDR=0.3392); COX1 vs NADH-ubiquinone oxidoreductase chain 1 (rho=0.771, FDR=0.6516). Interpret this map as an effect-size prioritization framework rather than a confirmatory endpoint.
 
 ### pLDDT_multivar_gene_pairs_matrix.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/pLDDT_multivar_gene_pairs_matrix.png)
 
-Pairs matrix interpretation: Each panel displays species-level pairwise behavior, while upper cells summarize rank-based association. This plot is primarily a diagnostic for leverage and shape in small-sample multivariate settings (Spearman, 1904) .
+Pairs matrix interpretation: Each panel displays species-level pairwise behavior, while upper cells summarize rank-based association. This plot is primarily a diagnostic for leverage and shape in small-sample multivariate settings (Spearman, 1904).
 
 ### pLDDT_multivar_PCA_scree.png
 
 ![](/Users/alexnunez/DEV/repos/updatedthesisnowlitreview/figures/pLDDT_multivar_PCA_scree.png)
 
-Scree interpretation: PC1 explains 45.44 % and PC2 explains 19.80 %, for 65.25 % cumulative variance (Jolliffe & Cadima, 2016) . Leave-one-species-out loading agreement ranges: PC1 0.359 to 0.997 ; PC2 0.291 to 0.930 . Lower-range values indicate sensitivity that should be reported transparently in interpretation.
+Scree interpretation: PC1 explains 45.44 % and PC2 explains 19.80 %, for 65.25 % cumulative variance (Jolliffe & Cadima, 2016). Leave-one-species-out loading agreement ranges: PC1 0.359 to 0.997; PC2 0.291 to 0.930. Lower-range values indicate sensitivity that should be reported transparently in interpretation.
 
 ## Integrated Conclusion
-Across figures, the analysis suggests structured species-level OXPHOS confidence differences from convergent descriptive and inferential evidence. The strongest observed shifts in this dataset are concentrated in Cytochrome c oxidase polypeptide, NADH-ubiquinone oxidoreductase chain 4L, NADH dehydrogenase subunit 6 while comparatively weaker/conserved behavior appears in COX1; Cytochrome b . Genes with unavailable inferential status under current replicate constraints: none . Coherence is demonstrated by compatible organization across heatmap, correlation, and PCA diagnostics rather than isolated figure-specific effects. For dzilamensis, mixed-profile interpretation is defined specifically by higher-rank genes Cytochrome c oxidase polypeptide; NADH dehydrogenase subunit 6 , mid-rank genes ATP synthase protein 8; ATP synthase subunit a; COX1; NADH-ubiquinone oxidoreductase chain 4L , and lower-rank genes Complex III subunit 3; Cytochrome b; NADH-ubiquinone oxidoreductase chain 1 . The working review hypothesis is pathway- and gene-specific adaptation-linked differentiation rather than global up/down shifts across OXPHOS. These statements are supported by the formal evidence stack (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995; Spearman, 1904; Jolliffe & Cadima, 2016; Chavez-Solis et al., 2022; Chavez-Solis et al., 2020; Jurado-Rivera et al., 2017) .
+Across figures, the analysis suggests structured species-level OXPHOS confidence differences from convergent descriptive and inferential evidence. The strongest observed shifts in this dataset are concentrated in Cytochrome c oxidase polypeptide, NADH-ubiquinone oxidoreductase chain 4L, NADH dehydrogenase subunit 6 while comparatively weaker/conserved behavior appears in COX1; Cytochrome b. Genes with unavailable inferential status under current replicate constraints: none. Coherence is demonstrated by compatible organization across heatmap, correlation, and PCA diagnostics rather than isolated figure-specific effects. For dzilamensis, mixed-profile interpretation is defined specifically by higher-rank genes Cytochrome c oxidase polypeptide; NADH dehydrogenase subunit 6, mid-rank genes ATP synthase protein 8; ATP synthase subunit a; COX1; NADH-ubiquinone oxidoreductase chain 4L, and lower-rank genes Complex III subunit 3; Cytochrome b; NADH-ubiquinone oxidoreductase chain 1. The working review hypothesis is pathway- and gene-specific adaptation-linked differentiation rather than global up/down shifts across OXPHOS. These statements are supported by the formal evidence stack (Kruskal & Wallis, 1952; Benjamini & Hochberg, 1995; Spearman, 1904; Jolliffe & Cadima, 2016; Chavez-Solis et al., 2022; Chavez-Solis et al., 2020; Jurado-Rivera et al., 2017).
 
 ## References
 
