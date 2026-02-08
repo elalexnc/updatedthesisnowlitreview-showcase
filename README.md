@@ -6,7 +6,7 @@ Public showcase repository for manuscript-ready v3.6 outputs and selected figure
 - Final v3.6 manuscript deliverables (`/manuscript`)
 - Selected multivariate and key gene-level figures (`/figures`)
 - Core result tables used in interpretation (`/data`)
-- Integrated narrative reports (`Thesis_V3.5_Integrated_Report.md`, `Thesis_V3.6_Integrated_Report.md`)
+- Integrated narrative report (`Thesis_V3.6_Integrated_Report.md`)
 
 ## What this does not include
 - Full analysis pipeline scripts
